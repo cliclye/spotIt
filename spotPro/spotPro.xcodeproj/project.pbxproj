@@ -1,0 +1,939 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* SpotProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* SpotProApp.swift */; };
+		A10000000000000000000002 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* AppConfiguration.swift */; };
+		A10000000000000000000003 /* UserPose.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* UserPose.swift */; };
+		A10000000000000000000004 /* CameraIntrinsics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* CameraIntrinsics.swift */; };
+		A10000000000000000000005 /* Aircraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* Aircraft.swift */; };
+		A10000000000000000000006 /* AircraftCandidate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* AircraftCandidate.swift */; };
+		A10000000000000000000007 /* TrackedAircraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* TrackedAircraft.swift */; };
+		A10000000000000000000008 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* LocationService.swift */; };
+		A10000000000000000000009 /* MotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* MotionService.swift */; };
+		A1000000000000000000000A /* OrientationFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* OrientationFilter.swift */; };
+		A1000000000000000000000B /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* CameraService.swift */; };
+		A1000000000000000000000C /* CameraFOVCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* CameraFOVCalculator.swift */; };
+		A1000000000000000000000D /* ADSBProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* ADSBProvider.swift */; };
+		A1000000000000000000000E /* OpenSkyProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* OpenSkyProvider.swift */; };
+		A1000000000000000000000F /* ADSBEnricher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* ADSBEnricher.swift */; };
+		A10000000000000000000010 /* MockADSBProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* MockADSBProvider.swift */; };
+		A10000000000000000000011 /* IdentificationPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* IdentificationPipeline.swift */; };
+		A10000000000000000000012 /* GeometryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* GeometryEngine.swift */; };
+		A10000000000000000000013 /* ProjectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* ProjectionEngine.swift */; };
+		A10000000000000000000014 /* ConfidenceScorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* ConfidenceScorer.swift */; };
+		A10000000000000000000015 /* AircraftTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* AircraftTracker.swift */; };
+		A10000000000000000000016 /* FlightTimeEstimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* FlightTimeEstimator.swift */; };
+		A10000000000000000000017 /* VisionVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* VisionVerifier.swift */; };
+		A10000000000000000000018 /* AircraftPresenceDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* AircraftPresenceDetector.swift */; };
+		A10000000000000000000019 /* AircraftFamilyClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* AircraftFamilyClassifier.swift */; };
+		A1000000000000000000001A /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* CameraView.swift */; };
+		A1000000000000000000001B /* CameraScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* CameraScreenView.swift */; };
+		A1000000000000000000001C /* AircraftOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001C /* AircraftOverlayView.swift */; };
+		A1000000000000000000001D /* AircraftLabelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001D /* AircraftLabelView.swift */; };
+		A1000000000000000000001E /* DebugOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001E /* DebugOverlayView.swift */; };
+		A1000000000000000000001F /* AngleMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001F /* AngleMath.swift */; };
+		A10000000000000000000020 /* GeoMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000020 /* GeoMath.swift */; };
+		A10000000000000000000021 /* FPSCounter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000021 /* FPSCounter.swift */; };
+		A10000000000000000000022 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000022 /* Assets.xcassets */; };
+		A10000000000000000000030 /* GeometryEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000030 /* GeometryEngineTests.swift */; };
+		A10000000000000000000031 /* ProjectionEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000031 /* ProjectionEngineTests.swift */; };
+		A10000000000000000000032 /* ConfidenceScorerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000032 /* ConfidenceScorerTests.swift */; };
+		A10000000000000000000033 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000033 /* DesignSystem.swift */; };
+		A10000000000000000000034 /* SpotProTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000034 /* SpotProTheme.swift */; };
+		A10000000000000000000035 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000035 /* HomeView.swift */; };
+		A10000000000000000000036 /* SkyOrientationGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000036 /* SkyOrientationGate.swift */; };
+		A10000000000000000000037 /* AircraftDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000037 /* AircraftDetailSheet.swift */; };
+		A10000000000000000000038 /* AirlineBranding.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000038 /* AirlineBranding.swift */; };
+		A10000000000000000000039 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000039 /* OnboardingView.swift */; };
+		A1000000000000000000003A /* SkyOrientationGateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000003A /* SkyOrientationGateTests.swift */; };
+		A1000000000000000000003B /* MapTrackerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000003B /* MapTrackerView.swift */; };
+		A1000000000000000000003C /* ADSBScope.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000003C /* ADSBScope.swift */; };
+		A1000000000000000000003D /* MajorAirport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000003D /* MajorAirport.swift */; };
+		A1000000000000000000003E /* AirportOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000003E /* AirportOverlayView.swift */; };
+		A1000000000000000000003F /* CameraAttitude.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000003F /* CameraAttitude.swift */; };
+		A10000000000000000000040 /* CameraHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000040 /* CameraHUDView.swift */; };
+		A10000000000000000000041 /* ADSBLolProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000041 /* ADSBLolProvider.swift */; };
+		A10000000000000000000042 /* FallbackADSBProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000042 /* FallbackADSBProvider.swift */; };
+		A10000000000000000000043 /* ADSBProviderError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000043 /* ADSBProviderError.swift */; };
+		A10000000000000000000044 /* MapViewportQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000044 /* MapViewportQuery.swift */; };
+		A10000000000000000000045 /* AircraftTrailStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000045 /* AircraftTrailStore.swift */; };
+		A10000000000000000000046 /* SkyProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000046 /* SkyProjection.swift */; };
+		A10000000000000000000047 /* SkyProjectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000047 /* SkyProjectionTests.swift */; };
+		A10000000000000000000048 /* GeometryResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000048 /* GeometryResult.swift */; };
+		A10000000000000000000049 /* CameraDisplayPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000049 /* CameraDisplayPolicy.swift */; };
+		A1000000000000000000004A /* CameraDisplayPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000004A /* CameraDisplayPolicyTests.swift */; };
+		A1000000000000000000004B /* AircraftDetailComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000004B /* AircraftDetailComponents.swift */; };
+		A1000000000000000000004C /* RotationMatrix3.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000004C /* RotationMatrix3.swift */; };
+		A1000000000000000000004D /* DeviceAttitude.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000004D /* DeviceAttitude.swift */; };
+		A1000000000000000000004E /* FlightDeckComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000004E /* FlightDeckComponents.swift */; };
+		A1000000000000000000004F /* FlightActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000004F /* FlightActivityAttributes.swift */; };
+		A10000000000000000000050 /* TrackedFlightManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000050 /* TrackedFlightManager.swift */; };
+		A10000000000000000000056 /* ADSBURLSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000056 /* ADSBURLSession.swift */; };
+		A10000000000000000000051 /* FlightTrackingLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000051 /* FlightTrackingLiveActivity.swift */; };
+		A10000000000000000000052 /* FlightActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000052 /* FlightActivityAttributes.swift */; };
+		A10000000000000000000053 /* SpotProWidgetExtensionBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000053 /* SpotProWidgetExtensionBundle.swift */; };
+		A10000000000000000000055 /* SpotProWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A40000000000000000000003 /* SpotProWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A30000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = spotPro;
+		};
+		A30000000000000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000003;
+			remoteInfo = SpotProWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* SpotProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotProApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* UserPose.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPose.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* CameraIntrinsics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraIntrinsics.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* Aircraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aircraft.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* AircraftCandidate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftCandidate.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* TrackedAircraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackedAircraft.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* MotionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionService.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* OrientationFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrientationFilter.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* CameraFOVCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraFOVCalculator.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* ADSBProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADSBProvider.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* OpenSkyProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenSkyProvider.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* ADSBEnricher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADSBEnricher.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* MockADSBProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockADSBProvider.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* IdentificationPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentificationPipeline.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* GeometryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometryEngine.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* ProjectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectionEngine.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* ConfidenceScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfidenceScorer.swift; sourceTree = "<group>"; };
+		A20000000000000000000015 /* AircraftTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftTracker.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* FlightTimeEstimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightTimeEstimator.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* VisionVerifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionVerifier.swift; sourceTree = "<group>"; };
+		A20000000000000000000018 /* AircraftPresenceDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftPresenceDetector.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* AircraftFamilyClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftFamilyClassifier.swift; sourceTree = "<group>"; };
+		A2000000000000000000001A /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001B /* CameraScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraScreenView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001C /* AircraftOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftOverlayView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001D /* AircraftLabelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftLabelView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001E /* DebugOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugOverlayView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001F /* AngleMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AngleMath.swift; sourceTree = "<group>"; };
+		A20000000000000000000020 /* GeoMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoMath.swift; sourceTree = "<group>"; };
+		A20000000000000000000021 /* FPSCounter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FPSCounter.swift; sourceTree = "<group>"; };
+		A20000000000000000000022 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000023 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000030 /* GeometryEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometryEngineTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000031 /* ProjectionEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectionEngineTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000032 /* ConfidenceScorerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfidenceScorerTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000033 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		A20000000000000000000034 /* SpotProTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotProTheme.swift; sourceTree = "<group>"; };
+		A20000000000000000000035 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A20000000000000000000036 /* SkyOrientationGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyOrientationGate.swift; sourceTree = "<group>"; };
+		A20000000000000000000037 /* AircraftDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftDetailSheet.swift; sourceTree = "<group>"; };
+		A20000000000000000000038 /* AirlineBranding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirlineBranding.swift; sourceTree = "<group>"; };
+		A20000000000000000000039 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A2000000000000000000003A /* SkyOrientationGateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyOrientationGateTests.swift; sourceTree = "<group>"; };
+		A2000000000000000000003B /* MapTrackerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapTrackerView.swift; sourceTree = "<group>"; };
+		A2000000000000000000003C /* ADSBScope.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADSBScope.swift; sourceTree = "<group>"; };
+		A2000000000000000000003D /* MajorAirport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MajorAirport.swift; sourceTree = "<group>"; };
+		A2000000000000000000003E /* AirportOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirportOverlayView.swift; sourceTree = "<group>"; };
+		A2000000000000000000003F /* CameraAttitude.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraAttitude.swift; sourceTree = "<group>"; };
+		A20000000000000000000040 /* CameraHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraHUDView.swift; sourceTree = "<group>"; };
+		A20000000000000000000041 /* ADSBLolProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADSBLolProvider.swift; sourceTree = "<group>"; };
+		A20000000000000000000042 /* FallbackADSBProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FallbackADSBProvider.swift; sourceTree = "<group>"; };
+		A20000000000000000000043 /* ADSBProviderError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADSBProviderError.swift; sourceTree = "<group>"; };
+		A20000000000000000000044 /* MapViewportQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewportQuery.swift; sourceTree = "<group>"; };
+		A20000000000000000000045 /* AircraftTrailStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftTrailStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000046 /* SkyProjection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyProjection.swift; sourceTree = "<group>"; };
+		A20000000000000000000047 /* SkyProjectionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyProjectionTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000048 /* GeometryResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometryResult.swift; sourceTree = "<group>"; };
+		A20000000000000000000049 /* CameraDisplayPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraDisplayPolicy.swift; sourceTree = "<group>"; };
+		A2000000000000000000004A /* CameraDisplayPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraDisplayPolicyTests.swift; sourceTree = "<group>"; };
+		A2000000000000000000004B /* AircraftDetailComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftDetailComponents.swift; sourceTree = "<group>"; };
+		A2000000000000000000004C /* RotationMatrix3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotationMatrix3.swift; sourceTree = "<group>"; };
+		A2000000000000000000004D /* DeviceAttitude.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceAttitude.swift; sourceTree = "<group>"; };
+		A2000000000000000000004E /* FlightDeckComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightDeckComponents.swift; sourceTree = "<group>"; };
+		A2000000000000000000004F /* FlightActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightActivityAttributes.swift; sourceTree = "<group>"; };
+		A20000000000000000000050 /* TrackedFlightManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackedFlightManager.swift; sourceTree = "<group>"; };
+		A20000000000000000000056 /* ADSBURLSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADSBURLSession.swift; sourceTree = "<group>"; };
+		A20000000000000000000051 /* FlightTrackingLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightTrackingLiveActivity.swift; sourceTree = "<group>"; };
+		A20000000000000000000052 /* FlightActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightActivityAttributes.swift; sourceTree = "<group>"; };
+		A20000000000000000000053 /* SpotProWidgetExtensionBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotProWidgetExtensionBundle.swift; sourceTree = "<group>"; };
+		A20000000000000000000054 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A40000000000000000000001 /* spotPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = spotPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A40000000000000000000002 /* SpotProTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SpotProTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A40000000000000000000003 /* SpotProWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SpotProWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A60000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A70000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A70000000000000000000002 /* spotPro */,
+				A70000000000000000000003 /* SpotProTests */,
+				A70000000000000000000017 /* SpotProWidgetExtension */,
+				A70000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A70000000000000000000002 /* spotPro */ = {
+			isa = PBXGroup;
+			children = (
+				A70000000000000000000005 /* App */,
+				A70000000000000000000006 /* Models */,
+				A70000000000000000000007 /* Services */,
+				A70000000000000000000008 /* Identification */,
+				A70000000000000000000009 /* Vision */,
+				A7000000000000000000000A /* UI */,
+				A70000000000000000000016 /* LiveActivity */,
+				A7000000000000000000000B /* Utilities */,
+				A20000000000000000000022 /* Assets.xcassets */,
+				A20000000000000000000023 /* Info.plist */,
+			);
+			path = spotPro;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000003 /* SpotProTests */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000030 /* GeometryEngineTests.swift */,
+				A20000000000000000000031 /* ProjectionEngineTests.swift */,
+				A20000000000000000000032 /* ConfidenceScorerTests.swift */,
+				A2000000000000000000003A /* SkyOrientationGateTests.swift */,
+				A20000000000000000000047 /* SkyProjectionTests.swift */,
+				A2000000000000000000004A /* CameraDisplayPolicyTests.swift */,
+			);
+			path = SpotProTests;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000001 /* spotPro.app */,
+				A40000000000000000000002 /* SpotProTests.xctest */,
+				A40000000000000000000003 /* SpotProWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000005 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* SpotProApp.swift */,
+				A20000000000000000000002 /* AppConfiguration.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000006 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000003 /* UserPose.swift */,
+				A20000000000000000000004 /* CameraIntrinsics.swift */,
+				A20000000000000000000005 /* Aircraft.swift */,
+				A20000000000000000000038 /* AirlineBranding.swift */,
+				A20000000000000000000006 /* AircraftCandidate.swift */,
+				A20000000000000000000048 /* GeometryResult.swift */,
+				A20000000000000000000007 /* TrackedAircraft.swift */,
+				A2000000000000000000003D /* MajorAirport.swift */,
+				A20000000000000000000044 /* MapViewportQuery.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000007 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A7000000000000000000000C /* Location */,
+				A7000000000000000000000D /* Motion */,
+				A7000000000000000000000E /* Camera */,
+				A7000000000000000000000F /* ADSB */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000008 /* Identification */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000011 /* IdentificationPipeline.swift */,
+				A20000000000000000000012 /* GeometryEngine.swift */,
+				A20000000000000000000013 /* ProjectionEngine.swift */,
+				A20000000000000000000014 /* ConfidenceScorer.swift */,
+				A20000000000000000000015 /* AircraftTracker.swift */,
+				A20000000000000000000016 /* FlightTimeEstimator.swift */,
+				A20000000000000000000036 /* SkyOrientationGate.swift */,
+				A2000000000000000000003F /* CameraAttitude.swift */,
+				A20000000000000000000045 /* AircraftTrailStore.swift */,
+				A20000000000000000000046 /* SkyProjection.swift */,
+				A20000000000000000000049 /* CameraDisplayPolicy.swift */,
+				A2000000000000000000004C /* RotationMatrix3.swift */,
+				A2000000000000000000004D /* DeviceAttitude.swift */,
+			);
+			path = Identification;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000009 /* Vision */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000017 /* VisionVerifier.swift */,
+				A20000000000000000000018 /* AircraftPresenceDetector.swift */,
+				A20000000000000000000019 /* AircraftFamilyClassifier.swift */,
+			);
+			path = Vision;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000A /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				A70000000000000000000013 /* Design */,
+				A70000000000000000000014 /* Home */,
+				A70000000000000000000010 /* Camera */,
+				A70000000000000000000015 /* Map */,
+				A70000000000000000000011 /* Overlay */,
+				A70000000000000000000012 /* Debug */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000B /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001F /* AngleMath.swift */,
+				A20000000000000000000020 /* GeoMath.swift */,
+				A20000000000000000000021 /* FPSCounter.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000C /* Location */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000008 /* LocationService.swift */,
+			);
+			path = Location;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000D /* Motion */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000009 /* MotionService.swift */,
+				A2000000000000000000000A /* OrientationFilter.swift */,
+			);
+			path = Motion;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000E /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000B /* CameraService.swift */,
+				A2000000000000000000000C /* CameraFOVCalculator.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000F /* ADSB */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000D /* ADSBProvider.swift */,
+				A2000000000000000000003C /* ADSBScope.swift */,
+				A2000000000000000000000E /* OpenSkyProvider.swift */,
+				A20000000000000000000041 /* ADSBLolProvider.swift */,
+				A20000000000000000000042 /* FallbackADSBProvider.swift */,
+				A20000000000000000000043 /* ADSBProviderError.swift */,
+				A20000000000000000000056 /* ADSBURLSession.swift */,
+				A2000000000000000000000F /* ADSBEnricher.swift */,
+				A20000000000000000000010 /* MockADSBProvider.swift */,
+			);
+			path = ADSB;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000013 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000033 /* DesignSystem.swift */,
+				A20000000000000000000034 /* SpotProTheme.swift */,
+				A2000000000000000000004E /* FlightDeckComponents.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000010 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001A /* CameraView.swift */,
+				A2000000000000000000001B /* CameraScreenView.swift */,
+				A20000000000000000000040 /* CameraHUDView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000011 /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001C /* AircraftOverlayView.swift */,
+				A2000000000000000000001D /* AircraftLabelView.swift */,
+				A20000000000000000000037 /* AircraftDetailSheet.swift */,
+				A2000000000000000000004B /* AircraftDetailComponents.swift */,
+				A2000000000000000000003E /* AirportOverlayView.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000014 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000035 /* HomeView.swift */,
+				A20000000000000000000039 /* OnboardingView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000015 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000003B /* MapTrackerView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000012 /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001E /* DebugOverlayView.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000016 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000004F /* FlightActivityAttributes.swift */,
+				A20000000000000000000050 /* TrackedFlightManager.swift */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000017 /* SpotProWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000051 /* FlightTrackingLiveActivity.swift */,
+				A20000000000000000000052 /* FlightActivityAttributes.swift */,
+				A20000000000000000000053 /* SpotProWidgetExtensionBundle.swift */,
+				A20000000000000000000054 /* Info.plist */,
+			);
+			name = SpotProWidgetExtension;
+			path = ../SpotProWidgetExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* spotPro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000003 /* Build configuration list for PBXNativeTarget "spotPro" */;
+			buildPhases = (
+				A80000000000000000000001 /* Sources */,
+				A60000000000000000000001 /* Frameworks */,
+				A80000000000000000000002 /* Resources */,
+				A80000000000000000000005 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A30000000000000000000004 /* PBXTargetDependency */,
+			);
+			name = spotPro;
+			productName = spotPro;
+			productReference = A40000000000000000000001 /* spotPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A50000000000000000000002 /* SpotProTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000004 /* Build configuration list for PBXNativeTarget "SpotProTests" */;
+			buildPhases = (
+				A80000000000000000000003 /* Sources */,
+				A60000000000000000000002 /* Frameworks */,
+				A80000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A30000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = SpotProTests;
+			productName = SpotProTests;
+			productReference = A40000000000000000000002 /* SpotProTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A50000000000000000000003 /* SpotProWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000005 /* Build configuration list for PBXNativeTarget "SpotProWidgetExtension" */;
+			buildPhases = (
+				A80000000000000000000006 /* Sources */,
+				A60000000000000000000003 /* Frameworks */,
+				A80000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpotProWidgetExtension;
+			productName = SpotProWidgetExtension;
+			productReference = A40000000000000000000003 /* SpotProWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A50000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = A50000000000000000000001;
+					};
+					A50000000000000000000003 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A90000000000000000000001 /* Build configuration list for PBXProject "spotPro" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A70000000000000000000001;
+			productRefGroup = A70000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* spotPro */,
+				A50000000000000000000002 /* SpotProTests */,
+				A50000000000000000000003 /* SpotProWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A80000000000000000000005 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A10000000000000000000055 /* SpotProWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A80000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000022 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A80000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A80000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A80000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* SpotProApp.swift in Sources */,
+				A10000000000000000000002 /* AppConfiguration.swift in Sources */,
+				A10000000000000000000003 /* UserPose.swift in Sources */,
+				A10000000000000000000004 /* CameraIntrinsics.swift in Sources */,
+				A10000000000000000000005 /* Aircraft.swift in Sources */,
+				A10000000000000000000006 /* AircraftCandidate.swift in Sources */,
+				A10000000000000000000007 /* TrackedAircraft.swift in Sources */,
+				A10000000000000000000008 /* LocationService.swift in Sources */,
+				A10000000000000000000009 /* MotionService.swift in Sources */,
+				A1000000000000000000000A /* OrientationFilter.swift in Sources */,
+				A1000000000000000000000B /* CameraService.swift in Sources */,
+				A1000000000000000000000C /* CameraFOVCalculator.swift in Sources */,
+				A1000000000000000000000D /* ADSBProvider.swift in Sources */,
+				A1000000000000000000000E /* OpenSkyProvider.swift in Sources */,
+				A1000000000000000000000F /* ADSBEnricher.swift in Sources */,
+				A10000000000000000000010 /* MockADSBProvider.swift in Sources */,
+				A10000000000000000000011 /* IdentificationPipeline.swift in Sources */,
+				A10000000000000000000012 /* GeometryEngine.swift in Sources */,
+				A10000000000000000000013 /* ProjectionEngine.swift in Sources */,
+				A10000000000000000000014 /* ConfidenceScorer.swift in Sources */,
+				A10000000000000000000015 /* AircraftTracker.swift in Sources */,
+				A10000000000000000000016 /* FlightTimeEstimator.swift in Sources */,
+				A10000000000000000000017 /* VisionVerifier.swift in Sources */,
+				A10000000000000000000018 /* AircraftPresenceDetector.swift in Sources */,
+				A10000000000000000000019 /* AircraftFamilyClassifier.swift in Sources */,
+				A1000000000000000000001A /* CameraView.swift in Sources */,
+				A1000000000000000000001B /* CameraScreenView.swift in Sources */,
+				A1000000000000000000001C /* AircraftOverlayView.swift in Sources */,
+				A1000000000000000000001D /* AircraftLabelView.swift in Sources */,
+				A1000000000000000000001E /* DebugOverlayView.swift in Sources */,
+				A1000000000000000000001F /* AngleMath.swift in Sources */,
+				A10000000000000000000020 /* GeoMath.swift in Sources */,
+				A10000000000000000000021 /* FPSCounter.swift in Sources */,
+				A10000000000000000000033 /* DesignSystem.swift in Sources */,
+				A10000000000000000000034 /* SpotProTheme.swift in Sources */,
+				A10000000000000000000035 /* HomeView.swift in Sources */,
+				A10000000000000000000036 /* SkyOrientationGate.swift in Sources */,
+				A10000000000000000000037 /* AircraftDetailSheet.swift in Sources */,
+				A1000000000000000000004B /* AircraftDetailComponents.swift in Sources */,
+				A10000000000000000000038 /* AirlineBranding.swift in Sources */,
+				A10000000000000000000039 /* OnboardingView.swift in Sources */,
+				A1000000000000000000003B /* MapTrackerView.swift in Sources */,
+				A1000000000000000000003C /* ADSBScope.swift in Sources */,
+				A1000000000000000000003D /* MajorAirport.swift in Sources */,
+				A1000000000000000000003E /* AirportOverlayView.swift in Sources */,
+				A1000000000000000000003F /* CameraAttitude.swift in Sources */,
+				A10000000000000000000040 /* CameraHUDView.swift in Sources */,
+				A10000000000000000000041 /* ADSBLolProvider.swift in Sources */,
+				A10000000000000000000042 /* FallbackADSBProvider.swift in Sources */,
+				A10000000000000000000043 /* ADSBProviderError.swift in Sources */,
+				A10000000000000000000044 /* MapViewportQuery.swift in Sources */,
+				A10000000000000000000045 /* AircraftTrailStore.swift in Sources */,
+				A10000000000000000000046 /* SkyProjection.swift in Sources */,
+				A10000000000000000000048 /* GeometryResult.swift in Sources */,
+				A10000000000000000000049 /* CameraDisplayPolicy.swift in Sources */,
+				A1000000000000000000004C /* RotationMatrix3.swift in Sources */,
+				A1000000000000000000004D /* DeviceAttitude.swift in Sources */,
+				A1000000000000000000004E /* FlightDeckComponents.swift in Sources */,
+				A1000000000000000000004F /* FlightActivityAttributes.swift in Sources */,
+				A10000000000000000000050 /* TrackedFlightManager.swift in Sources */,
+				A10000000000000000000056 /* ADSBURLSession.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A80000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000030 /* GeometryEngineTests.swift in Sources */,
+				A10000000000000000000031 /* ProjectionEngineTests.swift in Sources */,
+				A10000000000000000000032 /* ConfidenceScorerTests.swift in Sources */,
+				A1000000000000000000003A /* SkyOrientationGateTests.swift in Sources */,
+				A10000000000000000000047 /* SkyProjectionTests.swift in Sources */,
+				A1000000000000000000004A /* CameraDisplayPolicyTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A80000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000051 /* FlightTrackingLiveActivity.swift in Sources */,
+				A10000000000000000000052 /* FlightActivityAttributes.swift in Sources */,
+				A10000000000000000000053 /* SpotProWidgetExtensionBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A30000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* spotPro */;
+			targetProxy = A30000000000000000000001 /* PBXContainerItemProxy */;
+		};
+		A30000000000000000000004 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000003 /* SpotProWidgetExtension */;
+			targetProxy = A30000000000000000000003 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QNMLN5DT2A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = spotPro/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.spotpro.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QNMLN5DT2A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = spotPro/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.spotpro.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QNMLN5DT2A;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.spotpro.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/spotPro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/spotPro";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QNMLN5DT2A;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.spotpro.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/spotPro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/spotPro";
+			};
+			name = Release;
+		};
+		AA0000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QNMLN5DT2A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ../SpotProWidgetExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.spotpro.app.SpotProWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QNMLN5DT2A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ../SpotProWidgetExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.spotpro.app.SpotProWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000000000000000000001 /* Build configuration list for PBXProject "spotPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000001 /* Debug */,
+				AA0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000003 /* Build configuration list for PBXNativeTarget "spotPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000003 /* Debug */,
+				AA0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000004 /* Build configuration list for PBXNativeTarget "SpotProTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000005 /* Debug */,
+				AA0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000005 /* Build configuration list for PBXNativeTarget "SpotProWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000007 /* Debug */,
+				AA0000000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}
